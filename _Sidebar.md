@@ -1,1 +1,0 @@
-[Architecture](https://www.guiadacarreira.com.br/carreira/o-que-faz-um-arquiteto/)
